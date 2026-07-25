@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+
+# Temporary files
+*.tmp
+*.bak
+
+# Google Colab
+content/
+
+# ngrok
+ngrok.yml
+
+# Models
+models/*
+!models/README.md
+
+# Dataset
+Data/*
+!Data/README.md
+
+# Large model files
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+
+*.apk
